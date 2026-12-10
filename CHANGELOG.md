@@ -5,6 +5,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [6.0.2-alpha] - unreleased
+
+This is an alpha version! The changes listed here are not final.
+
+### Changed
+- Update package dependencies.
+
 ## [6.0.1] - 2026-12-01
 ### Changed
 - Update package dependencies. [#53678] [#53806] [#54704]
@@ -139,6 +146,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Initial release
 
+[6.0.2-alpha]: https://github.com/Automattic/action-required-review/compare/v6.0.1...v6.0.2-alpha
 [6.0.1]: https://github.com/Automattic/action-required-review/compare/v6.0.0...v6.0.1
 [6.0.0]: https://github.com/Automattic/action-required-review/compare/v5.0.1...v6.0.0
 [5.0.1]: https://github.com/Automattic/action-required-review/compare/v5.0.0...v5.0.1
